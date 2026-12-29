@@ -35,7 +35,7 @@ def remover_item(lista):
     if not lista:
         print("\nA lista de compras está vazia, informe um item para adicionar antes da remoção.")
         print("\tOPERAÇÃO ENCERRADA.")
-        return None
+        return
 
     #Informar item a ser removido
     item_remover = input("\nInforme o item que deseja remover da lista de compras: ").strip().lower()
@@ -44,7 +44,7 @@ def remover_item(lista):
     if not item_remover:
         print("\nNenhum item informado para remoção.")
         print("\tOPERAÇÃO ENCERRADA.")
-        return None
+        return
     
     #Verifica se o item informado está na lista de compras para ser removido
     for item in lista:
@@ -66,7 +66,7 @@ def remover_todos_itens(lista):
     if not lista:
         print("\nA lista de compras já está vazia, não há itens para remover.")
         print("\tOPERAÇÃO ENCERRADA.")
-        return None
+        return
     
     #Verifica se o usuário deseja realmente remover todos os itens da lista de compras
     confirmacao = input("\nTem certeza que deseja remover todos os itens da lista de compras? (S/N): ").strip().lower()
@@ -87,7 +87,7 @@ def exibir_lista(lista):
     if not lista:
         print("\nA lista de compras está vazia, informe um item para adicionar antes de exibir a lista.")
         print("\tOPERAÇÃO ENCERRADA.")
-        return None
+        return
 
     #Exibe a lista de compras com os itens numerados e informar quantos itens tem no total:
     print("\n== Lista de compras: ==")
@@ -139,7 +139,7 @@ while opcao != 5:
 
     #Opção 5 - Sair:
     elif opcao == 5:
-        print(f"\nObrigado pela sua cooperação!!!")
+        print("\nObrigado pela sua cooperação!!!")
         print("\tPROGRAMA ENCERRADO.\n")
         break
 

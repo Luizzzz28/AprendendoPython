@@ -15,6 +15,9 @@ ele escolha a opção de sair, encerrando o programa.
 Utilizar funções
 '''
 
+#Importações específicas:
+import sys
+
 #Funções a utilizar:
 
     #Opção 1: Adicionar contato
@@ -205,7 +208,7 @@ def exibir_contatos(contatos):
     print(f"{'\tNOME':^16} {'TELEFONE':^15} {'EMAIL':^25}")
     print("-" * 70)
 
-    for nome, info in contatos.items():
+    for info in contatos.values():
         print(f" {info['Nome'].title():<16} {info['Telefone']:<17} {info['Email']:<25}")
 
     print("\n\tOPERAÇÃO ENCERRADA.")
@@ -269,7 +272,7 @@ while True:
         print("\n\tPROGRAMA INTERROMPIDO PELO USUÁRIO.")
         print("\nSaindo do programa de contatos...")
         print("Isso é tudo !!! Obrigado por utilizar o programa de contatos.\n")
-        exit("\tFIM DO PROGRAMA.\n")
+        sys.exit("\tFIM DO PROGRAMA.\n")
 
     #Opção 1 - Adicionar contato
     if opcao == "1":
@@ -300,7 +303,7 @@ while True:
     elif opcao == "6":
         print("Saindo do programa de contatos...")
         print("Isso é tudo !!! Obrigado por utilizar o programa de contatos.\n")
-        exit("\tFIM DO PROGRAMA.\n")
+        sys.exit("\tFIM DO PROGRAMA.\n")
 
     #Opção inválida
     else:
