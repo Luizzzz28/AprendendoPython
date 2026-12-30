@@ -18,14 +18,14 @@ media = (nota1 + nota2) / 2
 if media >= 7:
     print(f"\nAluno: {nome_aluno}")
     print(f"Média: {media:.2f}")
-    print(f"Situação: Aprovado")
+    print("Situação: Aprovado")
 
 elif 5 <= media <= 7:
     print(f"\nAluno: {nome_aluno}")
     print(f"Média: {media:.2f}")
-    print(f"Situação: Recuperação")
+    print("Situação: Recuperação")
 
 else:
     print(f"\nAluno: {nome_aluno}")
     print(f"Média: {media:.2f}")
-    print(f"Situação: Reprovado")
+    print("Situação: Reprovado")

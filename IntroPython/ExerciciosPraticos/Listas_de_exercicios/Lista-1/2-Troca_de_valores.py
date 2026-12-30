@@ -9,13 +9,13 @@ A = int(input("Digite o 1° número: "))
 B = int(input("Digite o 2° número: "))
 
 #Apresentação em ordem original ---> A-B:
-print(f"\n\tValores de A e B em ordem original ('A-B'): ")
+print("\n\tValores de A e B em ordem original ('A-B'): ")
 print(f"A = {A}")
 print(f"B = {B}")
 
 #Troca dos valores de A-B para B-A:
 A, B = B, A
 
-print(f"\tValores depois da troca: ")
+print("\tValores depois da troca: ")
 print(f"A = {A}")
 print(f"B = {B}")

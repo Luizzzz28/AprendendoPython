@@ -23,7 +23,7 @@ MT = (T1 + T2) / 2
 MF = 0.8 * MP + 0.2 * MT
 
 #Apresentar as médias finais:
-print(f"\nMédias finais de cada processo de avaliação:")
+print("\nMédias finais de cada processo de avaliação:")
 print(f"\tMédia de provas (MP): {MP:.2f}")
 print(f"\tMédia de trabalhos (MT): {MT:.2f}")
 print(f"\tMédia final (MF): {MF:.2f}")

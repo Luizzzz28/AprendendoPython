@@ -76,7 +76,7 @@ while opcao != 4:
 
         #Opção 4 - Sair:
     elif opcao == 4:
-        print(f"\nObrigado pela sua cooperação!!!")
+        print("\nObrigado pela sua cooperação!!!")
         print("\tPROGRAMA ENCERRADO.")
         break
 

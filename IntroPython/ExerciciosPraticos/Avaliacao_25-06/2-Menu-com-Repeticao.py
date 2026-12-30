@@ -40,7 +40,7 @@ while opcao != 3:
     #Opção 2 - Listar os nomes adicionados:
     elif opcao == 2:
         if not lista_nomes:
-            print(f"\nNenhum nome adicionado, por favor inserir um.")
+            print("\nNenhum nome adicionado, por favor inserir um.")
             print("\tOPERAÇÃO ENCERRADA.")
         
         else:
@@ -51,7 +51,7 @@ while opcao != 3:
 
     #Opção 3 - Sair:
     elif opcao == 3:
-        print(f"\nObrigado pela sua cooperação!!!")
+        print("\nObrigado pela sua cooperação!!!")
         print("\tPROGRAMA ENCERRADO.")
         break
 
