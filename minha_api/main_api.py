@@ -14,9 +14,11 @@
     # Exemplo de requisição GET para listar livros:
     # http://127.0.0.1:8000/livros
 
-from fastapi import FastAPI
+#Lembre-se de instalar as dependências para utilização das importações
+
+from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-from fastapi import HTTPException
+
 
 class Livro(BaseModel):
     titulo: str

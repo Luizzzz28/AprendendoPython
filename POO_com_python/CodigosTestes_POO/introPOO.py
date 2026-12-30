@@ -96,4 +96,4 @@ a.idade = 5
 print(f"Nome do animal: {a.nome}")
 print(f"Idade do animal: {a.idade} anos")
 
-exit("\n\t!!! FIM DO PROGRAMA !!!")
+print("\n\t!!! FIM DO PROGRAMA !!!")

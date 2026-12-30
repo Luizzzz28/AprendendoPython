@@ -52,8 +52,6 @@ class Professor(Pessoa):
     def apresentar(self): # Sobrescreve o método
         print("Olá, sou um professor")
 
-class Professor(Pessoa):
-    def apresentar(self):
         super().apresentar() # Chama o método da superclasse
         print("E também sou um professor")
 

@@ -11,6 +11,9 @@ interativo:
 Utilizar função
 '''
 
+# Importar módulo sys
+import sys
+
     #Funções a utilizar:
 
 #Função consultar saldo - opção 1
@@ -79,13 +82,13 @@ try:
 except ValueError:
     print("Erro: Saldo inicial inválido. Informe um valor numérico correspondente e tente novamente.\n")
     print("\tFIM DO PROGRAMA.")
-    exit("== Programa encerrado devido a erro de entrada ==\n")
+    sys.exit("== Programa encerrado devido a erro de entrada ==\n")
 
 nome = input("Informe seu nome: ")
 if nome.strip() == "":
     print("Erro: Nome inválido. Informe seu nome válido e tente novamente.\n")
     print("\tFIM DO PROGRAMA.")
-    exit("== Programa encerrado devido a erro de entrada ==\n")
+    sys.exit("== Programa encerrado devido a erro de entrada ==\n")
 
 print(f"\nBEM-VINDO {nome}! Esse é seu caixa eletrônico, estamos felizes em atendê-lo.")
 
@@ -119,7 +122,7 @@ while opcao != 4:
 
     #Opção 4 - Sair:
     elif opcao == 4:
-        print(f"\nObrigado pela sua cooperação!!!")
+        print("\nObrigado pela sua cooperação!!!")
         print("\tPROGRAMA ENCERRADO.")
         break
 
